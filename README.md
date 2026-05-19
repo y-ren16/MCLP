@@ -2,15 +2,23 @@
 
 This repository contains the inference code and model weights for the paper:
 
-> **Evaluating and Rewarding LALMs for Expressive Role-Play TTS via Mean Continuation Log-Probability**  
-> Yong Ren\*, Jingbei Li\*, Haiyang Sun, Yujie Chen, Cheng Yi, Yechang Huang, Hao Gu, Ye Bai, Xuerui Yang  
+> **Evaluating and Rewarding LALMs for Expressive Role-Play TTS via Mean Continuation Log-Probability**
+> Yong Ren\*, Jingbei Li\*, Haiyang Sun, Yujie Chen, Cheng Yi, Yechang Huang, Hao Gu, Ye Bai, Xuerui Yang
 > ICML 2026 | [Paper](https://arxiv.org/abs/2601.22661)
+
+<p align="center">
+📑 <a href="https://arxiv.org/abs/2601.22661">Paper</a> &nbsp;|&nbsp;
+📊 <a href="https://huggingface.co/datasets/y-ren16/WenetSpeech-RP">Dataset</a> &nbsp;|&nbsp;
+🗣️ <a href="https://huggingface.co/y-ren16/MCLP-RPTTS">MCLP-RPTTS Model</a> &nbsp;|&nbsp;
+🔢 <a href="https://huggingface.co/y-ren16/MCLP-Score">MCLP-Score Model</a>
+</p>
 
 ## Overview
 
 We provide:
-- **MCLP-RP-TTS-GRPO**: The Role-Play TTS model fine-tuned with SFT + GRPO using MCLP reward
-- **MCLP-CS**: The Continuation Score model for computing MCLP metric
+- **[MCLP-RPTTS](https://huggingface.co/y-ren16/MCLP-RPTTS)**: The Role-Play TTS model fine-tuned with SFT + GRPO using MCLP reward
+- **[MCLP-Score](https://huggingface.co/y-ren16/MCLP-Score)**: The Continuation Score model for computing MCLP metric
+- **[WenetSpeech-RP](https://huggingface.co/datasets/y-ren16/WenetSpeech-RP)**: A large-scale Role-Play TTS dataset with rich scene and character annotations
 - **Inference code**: Scripts for role-play speech synthesis and MCLP evaluation
 
 ## Directory Structure
