@@ -8,6 +8,7 @@ This repository contains the inference code and model weights for the paper:
 
 <p align="center">
 📑 <a href="https://arxiv.org/abs/2601.22661">Paper</a> &nbsp;|&nbsp;
+🎧 <a href="https://mclp-tts.github.io/mclp/">Demo</a> &nbsp;|&nbsp;
 📊 <a href="https://huggingface.co/datasets/y-ren16/WenetSpeech-RP">Dataset</a> &nbsp;|&nbsp;
 🗣️ <a href="https://huggingface.co/y-ren16/MCLP-RPTTS">MCLP-RPTTS Model</a> &nbsp;|&nbsp;
 🔢 <a href="https://huggingface.co/y-ren16/MCLP-Score">MCLP-Score Model</a>
